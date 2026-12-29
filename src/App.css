@@ -1,0 +1,42 @@
+@import "tailwindcss";
+@plugin "daisyui";
+
+@plugin "daisyui/theme" {
+  name: "light";
+  default: true;
+  prefersdark: true;
+  color-scheme: "light";
+  --color-base-100: oklch(100.0% 0.000 0.0); /* #ffffff */
+  --color-base-200: oklch(95.5% 0.009 67.7); /* #f4efea */
+  --color-base-300: oklch(89.9% 0.012 59.6); /* #e4dcd6 */
+  --color-base-content: oklch(17.9% 0.008 346.2); /* #141012 */
+  --color-primary: oklch(52.9% 0.208 23.9); /* #c80f28 */
+  --color-primary-content: oklch(100.0% 0.000 0.0); /* #ffffff */
+  --color-secondary: oklch(36.8% 0.024 353.9); /* #4a3a40 */
+  --color-secondary-content: oklch(95.5% 0.009 67.7); /* #f4efea */
+  --color-accent: oklch(85.6% 0.058 228.2); /* #a9d8ee */
+  --color-accent-content: oklch(17.9% 0.008 346.2); /* #141012 */
+  --color-neutral: oklch(17.9% 0.008 346.2); /* #141012 */
+  --color-neutral-content: oklch(95.5% 0.009 67.7); /* #f4efea */
+  --color-info: oklch(51.2% 0.094 233.5); /* #1f6f94 */
+  --color-info-content: oklch(100.0% 0.000 0.0); /* #ffffff */
+  --color-success: oklch(52.9% 0.106 154.4); /* #2f7d4f */
+  --color-success-content: oklch(100.0% 0.000 0.0); /* #ffffff */
+  --color-warning: oklch(81.1% 0.153 82.1); /* #f2b632 */
+  --color-warning-content: oklch(17.9% 0.008 346.2); /* #141012 */
+  --color-error: oklch(45.3% 0.175 1.8); /* #9c0f4f */
+  --color-error-content: oklch(100.0% 0.000 0.0); /* #ffffff */
+  --radius-selector: 0.5rem;
+  --radius-field: 0rem;
+  --radius-box: 0rem;
+  --size-selector: 0.25rem;
+  --size-field: 0.25rem;
+  --border: 1px;
+  --depth: 0;
+  --noise: 1;
+}
+
+
+@utility card {
+    @apply border-2 border-neutral shadow-[4px_4px_0_0_var(--color-neutral)];
+}
