@@ -1,7 +1,7 @@
 {
-  "name": "example-basic",
+  "name": "haze",
   "version": "0.0.0",
-  "description": "",
+  "description": "Personal goal tracking app",
   "type": "module",
   "scripts": {
     "dev": "vite",
