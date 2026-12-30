@@ -61,7 +61,7 @@ export default function Home() {
 
         if (runningSince) {
             const howLongSinceStartRun = Date.now() - runningSince;
-            if (howLongSinceStartRun / 1000 / 60 > 10 && (!lastNotification || ((Date.now() - lastNotification) / 1000 / 60) > 5)) {
+            if (howLongSinceStartRun / 1000 / 60 > 30 && (!lastNotification || ((Date.now() - lastNotification) / 1000 / 60) > 5)) {
                 if (Notification.permission === "granted") {
                     new Notification("You have been productive for 30 minutes, take a step back and enjoy a breaks");
                     lastNotification = Date.now()
